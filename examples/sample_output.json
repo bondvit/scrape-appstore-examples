@@ -1,0 +1,53 @@
+[
+  {
+    "review_id": "14146259565",
+    "app_id": "389801252",
+    "country": "us",
+    "rating": 5,
+    "title": "✅",
+    "body": "The Best🫶🏼",
+    "author": "old wolfff ss",
+    "author_url": "https://itunes.apple.com/us/reviews/id538281769",
+    "app_version": "432.0.0",
+    "date": "2026-06-05T03:45:07-07:00",
+    "vote_count": 0,
+    "vote_sum": 0,
+    "scraped_at": "2026-06-06T13:51:50Z",
+    "parse_confidence": 1,
+    "warnings": []
+  },
+  {
+    "review_id": "14146239157",
+    "app_id": "389801252",
+    "country": "us",
+    "rating": 1,
+    "title": "👎🏼👎🏼👎🏼",
+    "body": "No se actualiza del año 2026 parece que se quedó en el 2024",
+    "author": "👎🏼👎🏼👎🏼muy mal",
+    "author_url": "https://itunes.apple.com/us/reviews/id1896861524",
+    "app_version": "432.0.0",
+    "date": "2026-06-05T03:37:14-07:00",
+    "vote_count": 0,
+    "vote_sum": 0,
+    "scraped_at": "2026-06-06T13:51:50Z",
+    "parse_confidence": 1,
+    "warnings": []
+  },
+  {
+    "review_id": "14146202052",
+    "app_id": "389801252",
+    "country": "us",
+    "rating": 1,
+    "title": "This is a con",
+    "body": "We all just need to stop getting information here. The worst",
+    "author": "bbbbbbbbbbbbbhhhhhhhhhhhh",
+    "author_url": "https://itunes.apple.com/us/reviews/id239284811",
+    "app_version": "432.0.0",
+    "date": "2026-06-05T03:22:31-07:00",
+    "vote_count": 0,
+    "vote_sum": 0,
+    "scraped_at": "2026-06-06T13:51:50Z",
+    "parse_confidence": 1,
+    "warnings": []
+  }
+]
